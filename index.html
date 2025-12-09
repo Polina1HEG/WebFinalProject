@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Мета-теги для SEO -->
+    <title>Flower Bloom | Цветочный бутик с доставкой</title>
+    <meta name="description" content="Эксклюзивные букеты, комнатные растения и цветочные композиции с доставкой по городу. Создаём эмоции с 2015 года.">
+    <meta name="keywords" content="цветы, букеты, доставка цветов, комнатные растения, цветочный магазин">
+    
+    <!-- Open Graph для соцсетей -->
+    <meta property="og:title" content="Flower Bloom | Цветочный бутик">
+    <meta property="og:description" content="Эксклюзивные букеты с доставкой">
+    <meta property="og:type" content="website">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    
+    <!-- Font Awesome для иконок -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Основные стили -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="#" class="logo">
+                    <i class="fas fa-seedling"></i>
+                    Flower Bloom
+                </a>
+                
+                <button class="menu-toggle" id="menuToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+                
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#home" class="nav-link active">Главная</a></li>
+                    <li><a href="#bouquets" class="nav-link">Букеты</a></li>
+                   
+                    <li><a href="#about" class="nav-link">О нас</a></li>
+                    <li><a href="#contact" class="nav-link">Контакты</a></li>
+                    <li class="cart-icon">
+                        <a href="#cart" id="cartBtn">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span class="cart-count">0</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Главный баннер -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Цветы, которые говорят за вас</h1>
+                <p class="hero-subtitle">Эксклюзивные букеты и композиции для особых моментов</p>
+                <a href="#bouquets" class="btn btn-primary">Выбрать букет</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Преимущества -->
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">Почему выбирают нас</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <h3>Бесплатная доставка</h3>
+                    <p>Доставляем букеты в течение 2 часов по всему городу</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3>Свежесть гарантирована</h3>
+                    <p>Все цветы отбираются в день доставки</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Индивидуальный подход</h3>
+                    <p>Создаём уникальные букеты по вашим пожеланиям</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Каталог букетов -->
+    <section class="catalog" id="bouquets">
+        <div class="container">
+            <h2 class="section-title">Популярные букеты</h2>
+            <p class="section-subtitle">Выберите идеальный букет для любого повода</p>
+            
+            <div class="bouquets-grid" id="bouquetsContainer">
+                <!-- Букеты будут добавлены через JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- О нас -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">Наша история</h2>
+                    <p>Flower Bloom — это не просто цветочный магазин. Это место, где рождаются эмоции и создаются прекрасные моменты.</p>
+                    <p>С 2015 года мы помогаем нашим клиентам выражать свои чувства через цветы. Наши флористы — настоящие художники, которые вкладывают душу в каждую композицию.</p>
+                    <p>Мы работаем напрямую с лучшими плантациями Голландии, Эквадора и Кении, чтобы гарантировать свежесть и качество каждого цветка.</p>
+                    <a href="#contact" class="btn btn-secondary">Связаться с нами</a>
+                </div>
+                <div class="about-image">
+                    <div class="image-placeholder">
+                      
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Контакты -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">Контакты</h2>
+            
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Приходите к нам</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> г. Москва, ул. Цветочная, 15</p>
+                    <p><i class="fas fa-phone"></i> +7 (495) 123-45-67</p>
+                    <p><i class="fas fa-envelope"></i> hello@flowerbloom.ru</p>
+                    <p><i class="fas fa-clock"></i> Ежедневно с 9:00 до 21:00</p>
+                    
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-vk"></i></a>
+                        <a href="#"><i class="fab fa-telegram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <h3>Заказать обратный звонок</h3>
+                    <form id="callbackForm">
+                        <div class="form-group">
+                            <input type="text" placeholder="Ваше имя" id="name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" placeholder="Телефон" id="phone" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Сообщение (необязательно)" id="message" rows="4"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Заказать звонок</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Корзина (модальное окно) -->
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-content">
+            <div class="cart-header">
+                <h3>Ваша корзина</h3>
+                <button class="close-cart" id="closeCart">&times;</button>
+            </div>
+            <div class="cart-body" id="cartBody">
+                <p class="empty-cart">Корзина пуста</p>
+            </div>
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <span>Итого:</span>
+                    <span id="cartTotal">0 ₽</span>
+                </div>
+                <button class="btn btn-primary" id="checkoutBtn">Оформить заказ</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Подвал сайта -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <a href="#" class="logo">
+                        <i class="fas fa-seedling"></i>
+                        Flower Bloom
+                    </a>
+                    <p>Создаём эмоции с 2015 года</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Быстрые ссылки</h4>
+                    <ul>
+                        <li><a href="#bouquets">Букеты</a></li>
+                        <li><a href="#plants">Растения</a></li>
+                        <li><a href="#about">О нас</a></li>
+                        <li><a href="#contact">Контакты</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-subscribe">
+                    <h4>Подпишитесь на новости</h4>
+                    <p>Узнавайте первыми о новых поступлениях и акциях</p>
+                    <form id="subscribeForm">
+                        <input type="email" placeholder="Ваш email" required>
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 Flower Bloom. Все права защищены.</p>
+                <p>Сайт создан для практики деплоя</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Скрипты -->
+    <script src="script.js"></script>
+</body>
+</html>
